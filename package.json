@@ -1,0 +1,20 @@
+{
+  "name": "build-a-prime-number-checker-module",
+  "version": "1.0.0",
+  "description": "build a prime number calculator",
+  "keywords": [
+    "prime",
+    "isPrime",
+    "numbers",
+    "n",
+    "github",
+    "is",
+    "Aterrible",
+    "service",
+    "Mathmatics"
+  ],
+  "license": "MIT",
+  "author": "Drewlius",
+  "type": "commonjs",
+  "main": "index.js"
+}
